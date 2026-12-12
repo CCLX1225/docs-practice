@@ -1,49 +1,36 @@
-```
-# Canva Quick Guide: Create a Campus Event Poster
+# Documentation Project Proposal
 
-A short documentation set for student event organizers who need a campus
-event poster and have never used Canva before.
+## Project overview
 
-- **Product:** Canva
-- **Platform:** Web version, free account, desktop browser, English interface
-- **Reader:** A first-time Canva user organizing a campus event who needs one poster
-- **Task scope:** Three related tasks, using features available in a free account
+- **Product:** [Canva]
+- **Platform:** [Desktop web browser, English interface]
+- **Intended reader:** [First-time student event organizers]
+- **Project scope:** [Two related tasks using basic account features]
+- **Core task:** [Create an event poster]
 
-## Tasks
+## User tasks
 
-1. Create a poster from a template. *(first core task)*
-2. Edit the text, colours, and images.
-3. Download the poster as a PDF.
-
-## Why this project
-
-Student event organizers usually need a poster within a day and have no
-design training. Free templates plus a short step-by-step guide are enough
-for them to finish one poster without help. The three tasks are related:
-a reader creates, edits, and then exports the same poster.
+1. [Create an event poster from a Canva template.]
+2. [Export the completed poster as a PDF.]
 
 ## Document plan
 
-| File | Purpose | Milestone |
-| --- | --- | --- |
-| `quick-start.md` | One poster in about ten minutes | Session 5 |
-| `user-guide.md` | The three tasks in detail | Session 6 |
-| `faq.md` | Common problems and answers | Session 7 |
-| `review-report.md` | Peer test results and revisions | Session 8 |
-| `assets/` | Screenshots used in the guide | Session 6–7 |
-| `practice/github-repository-guide.md` | My earlier GitHub tutorial, kept as practice | Done |
+| Stage | Document | Purpose |
+|---|---|---|
+| README | `README.md` | Project proposal, scope, tasks, and navigation |
+| Session 5 | `quick-start.md` | A short guide for the core poster-creation task |
+| Session 6 | `user-guide.md` | Detailed instructions for both selected tasks |
+| Session 7 | `faq.md` | Common access, editing, and export problems |
+| Review | `review-report.md` | Peer feedback and verification record |
+| Assets | `assets/` | Verified screenshots used in the guides |
 
-## Tools and why
+The existing GitHub tutorial is preserved in
+[`practice/github-repository-guide.md`](practice/github-repository-guide.md).
 
-I write and preview the files in GitHub's web Markdown editor so the
-headings and links are visible before I publish. I keep the source and
-every revision in this repository, which lets a classmate comment on a
-specific change instead of a whole document. I use labelled screenshots
-for interface steps, and I check every AI suggestion against the real
-Canva screen before accepting it.
+## Tool choices
 
-## Status
-
-Session 4 checkpoint: product, reader, and task scope defined; document
-plan drafted; earlier practice tutorial stored under `practice/`.
-```
+I will use GitHub's web Markdown editor because it provides live preview and
+version history without requiring a local Git installation. I will use
+screenshots to show exact interface controls and GitHub commits to track
+revisions. I will use AI only to suggest wording, and I will verify every
+command, link, and interface label against the real product.
