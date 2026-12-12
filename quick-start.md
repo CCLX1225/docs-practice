@@ -21,10 +21,24 @@ renders before saving it.
 1. On your repository's Code page, select **Add file**.
 2. Select **Create new file**.
 3. In the **Name your file…** box, enter a file name with the `.md` extension, for example `notes.md`.
-4. In the **Edit** tab, enter one Markdown heading and one short paragraph.
+4. In the **Edit** tab, type a heading `# My notes` and one short paragraph `Write a short note here.`
+5. Select the **Preview** tab to check how the text renders.
+6. If the preview looks correct, select **Commit changes…** at the top right.
+7. In the commit dialog, enter a short message, for example `Add notes.md`.
+8. Keep **Commit directly to the main branch** selected, then select **Commit changes**.
 
-   Example:
+## Result check
 
-   ```markdown
-   # My notes
-   Write a short note here.
+The new file appears in the repository file list. Open the file and confirm
+that the heading and paragraph render as formatted text.
+
+![Preview rendering of the notes file](assets/preview-rendered.png)
+
+## If it does not work
+
+- If the **Commit changes…** button is disabled, check that the file name and editor are not empty.
+- If you cannot open the editor, confirm that you are signed in and have edit access to the repository.
+
+## Related
+
+- Project overview: `README.md`
