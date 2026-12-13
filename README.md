@@ -15,6 +15,11 @@ problems, and illustrate steps with screenshots.
 2. Open an Issue to report an unclear step.
 3. Add a labelled screenshot to the README.
 
+## Guides
+
+- [Quick start: Add a Markdown file](quick-start.md)
+- [User guide: Upload and link a screenshot](user-guide.md)
+
 ## Why this project
 
 New documentation writers often already have a repository from a course or
@@ -29,7 +34,7 @@ itself, which is covered in the practice tutorial under `practice/`.
 | File | Purpose | Milestone |
 | --- | --- | --- |
 | `quick-start.md` | Add one Markdown file in about ten minutes | Session 5 |
-| `user-guide.md` | The three tasks in detail | Session 6 |
+| `user-guide.md` | Upload and link a labelled screenshot | Session 6 |
 | `faq.md` | Common problems and answers | Session 7 |
 | `review-report.md` | Peer test results and revisions | Session 8 |
 | `assets/` | Screenshots used in the guide | Session 6–7 |
@@ -48,3 +53,8 @@ GitHub screen before accepting it.
 
 Session 4 checkpoint: product, reader, and task scope defined; document
 plan drafted; earlier practice tutorial stored under `practice/`.
+
+## Reference
+
+- Reference: [GitHub Hello World tutorial](https://docs.github.com/en/get-started/using-github/hello-world)
+- I put account requirements before the steps in my guide.
