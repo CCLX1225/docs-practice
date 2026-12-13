@@ -49,9 +49,8 @@ appears there and opens as a PNG image.
 
 ### Check the result
 
-Return to the repository's main page. Confirm that the screenshot appears
-below the project introduction and that the alt text describes the
-control the reader needs to find.
+Open the assets/ folder. Confirm that task-1.png appears in the file
+list and that selecting it opens a PNG image.
 
 ## If it does not work
 
