@@ -4,6 +4,8 @@ A short documentation set for graduate students and new technical writers
 who already have a private repository and need to add files, report
 problems, and illustrate steps with screenshots.
 
+![The Add file menu showing the Upload files option](assets/task-1.png)
+
 - **Product:** GitHub (web)
 - **Platform:** Desktop browser, English interface
 - **Reader:** A graduate student who already has a private repository and needs to maintain documentation inside it
