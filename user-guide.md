@@ -49,8 +49,9 @@ appears there and opens as a PNG image.
 
 ### Check the result
 
-Open the assets/ folder. Confirm that task-1.png appears in the file
-list and that selecting it opens a PNG image.
+Return to the repository's main page, open `README.md`, and confirm
+that the screenshot appears immediately below the project introduction.
+The alt text should describe the Add file menu and the Upload files option.
 
 ## If it does not work
 
@@ -63,4 +64,4 @@ list and that selecting it opens a PNG image.
 ## Related
 
 - [Quick start: Add a Markdown file](quick-start.md)
-- Project overview: `README.md`
+- [Project overview](README.md)
