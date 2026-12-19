@@ -53,8 +53,8 @@ GitHub screen before accepting it.
 
 ## Status
 
-Session 4 checkpoint: product, reader, and task scope defined; document
-plan drafted; earlier practice tutorial stored under `practice/`.
+Session 6 checkpoint: quick-start and user guide completed; verified
+screenshots, working guide links, and a documented revision are saved.
 
 ## Reference
 
