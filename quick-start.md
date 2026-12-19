@@ -41,4 +41,4 @@ that the heading and paragraph render as formatted text.
 
 ## Related
 
-- Project overview: `README.md`
+- [Project overview](README.md)
