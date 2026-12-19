@@ -21,6 +21,7 @@ problems, and illustrate steps with screenshots.
 
 - [Quick start: Add a Markdown file](quick-start.md)
 - [User guide: Upload and link a screenshot](user-guide.md)
+- [FAQ: Common problems](faq.md)
 
 ## Why this project
 
@@ -37,7 +38,7 @@ itself, which is covered in the practice tutorial under `practice/`.
 | --- | --- | --- |
 | `quick-start.md` | Add one Markdown file in about ten minutes | Session 5 |
 | `user-guide.md` | Upload and link a labelled screenshot | Session 6 |
-| `faq.md` | Common problems and answers | Session 7 |
+| `faq.md` | Common problems and answers | Session 7 (done) |
 | `review-report.md` | Peer test results and revisions | Session 8 |
 | `assets/` | Screenshots used in the guide | Session 6–7 |
 | `practice/github-repository-guide.md` | My earlier repository-creation tutorial, kept as practice | Done |
@@ -53,8 +54,8 @@ GitHub screen before accepting it.
 
 ## Status
 
-Session 6 checkpoint: quick-start and user guide completed; verified
-screenshots, working guide links, and a documented revision are saved.
+Session 7 checkpoint: FAQ added; an Issue and a pull request document the
+reporting workflow and improve project navigation.
 
 ## Reference
 
