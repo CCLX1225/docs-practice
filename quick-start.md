@@ -22,7 +22,7 @@ renders before saving it.
 2. Select **Create new file**.
 3. In the **Name your file…** box, enter a file name with the `.md` extension, for example `notes.md`.
 4. In the **Edit** tab, type a heading `# My notes` and one short paragraph `Write a short note here.`
-5. Select the **Preview** tab to check how the text renders.
+5. Select the **Preview** tab and confirm that **My notes** appears as a heading above the paragraph.
 6. If the preview looks correct, select **Commit changes…** at the top right.
 7. In the commit dialog, enter a short message, for example `Add notes.md`.
 8. Keep **Commit directly to the main branch** selected, then select **Commit changes**.
