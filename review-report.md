@@ -19,7 +19,8 @@
 ## Feedback and checks
 
 - **Session 7 PR:** [PR #2](https://github.com/CCLX1225/docs-practice/pull/2).
-- **Peer feedback:** Pending. PR #2 currently contains only a self-review. A classmate must add a specific comment using their own GitHub account, and the author must reply before final submission.
+- **Peer feedback:** [@goatasuka commented on PR #2](https://github.com/CCLX1225/docs-practice/pull/2#issuecomment-8060198265) on 25 December 2026: "Why does my screenshot not appear?"
+- **Author response:** [Replied in PR #2](https://github.com/CCLX1225/docs-practice/pull/2#issuecomment-8060455962) with the checks from `faq.md`: confirm the exact case-sensitive path `assets/task-1.png`, check the folder, file name, and extension, and use **Preview** to confirm that the image renders. The path was also checked against the repository and live GitHub Preview view.
 - **README navigation:** Passed. README links to `quick-start.md`, `user-guide.md`, `faq.md`, `AGENTS.md`, and `review-report.md`.
 - **Image paths:** Passed. `assets/preview-rendered.png` and `assets/task-1.png` exist and match the guide references.
 - **FAQ scope:** Passed. `faq.md` contains three questions aligned with the project tasks.
@@ -29,6 +30,5 @@
 
 ## Limits
 
-- **Peer feedback:** Not yet available. This report must be updated with the classmate's actual comment and the author's reply.
 - **Environment:** The task was checked only for the English desktop-browser interface stated in the guides. Mobile browsers and localized interfaces were not tested.
 - **Time sensitivity:** Interface labels were observed on 25 December 2026 and may change in future GitHub releases.
