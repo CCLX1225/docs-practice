@@ -20,7 +20,7 @@
 
 - **Session 7 PR:** [PR #2](https://github.com/CCLX1225/docs-practice/pull/2).
 - **Peer feedback:** Pending. PR #2 currently contains only a self-review. A classmate must add a specific comment using their own GitHub account, and the author must reply before final submission.
-- **README navigation:** Passed. README links to `quick-start.md`, `user-guide.md`, and `faq.md`.
+- **README navigation:** Passed. README links to `quick-start.md`, `user-guide.md`, `faq.md`, `AGENTS.md`, and `review-report.md`.
 - **Image paths:** Passed. `assets/preview-rendered.png` and `assets/task-1.png` exist and match the guide references.
 - **FAQ scope:** Passed. `faq.md` contains three questions aligned with the project tasks.
 - **Live interface labels:** Passed. The GitHub English desktop interface showed **Add file**, **Create new file**, **Preview**, **Commit changes…**, and **Commit changes**.
