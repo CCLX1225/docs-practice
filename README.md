@@ -60,10 +60,9 @@ GitHub screen before accepting it.
 
 ## Status
 
-Final documentation package prepared: quick-start, user guide, FAQ,
+Final project package complete: quick-start, user guide, three-question FAQ,
 AI editing instructions, and an evidence-based review report are saved.
-A real classmate comment and reply on PR #2 remain to be added before
-final submission.
+A classmate reviewed PR #2 and the author replied.
 
 ## Reference
 
