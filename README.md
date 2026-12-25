@@ -23,6 +23,11 @@ problems, and illustrate steps with screenshots.
 - [User guide: Upload and link a screenshot](user-guide.md)
 - [FAQ: Common problems](faq.md)
 
+## Project documents
+
+- [AI editing instructions](AGENTS.md)
+- [Review report](review-report.md)
+
 ## Why this project
 
 New documentation writers often already have a repository from a course or
@@ -38,8 +43,9 @@ itself, which is covered in the practice tutorial under `practice/`.
 | --- | --- | --- |
 | `quick-start.md` | Add one Markdown file in about ten minutes | Session 5 |
 | `user-guide.md` | Upload and link a labelled screenshot | Session 6 |
-| `faq.md` | Common problems and answers | Session 7 (done) |
-| `review-report.md` | Peer test results and revisions | Session 8 |
+| `faq.md` | Three verified answers about the project tasks | Session 7 (done) |
+| `AGENTS.md` | AI editing scope and verification expectations | Session 8 (done) |
+| `review-report.md` | AI review decisions, evidence, checks, and limits | Session 8 (done) |
 | `assets/` | Screenshots used in the guide | Session 6–7 |
 | `practice/github-repository-guide.md` | My earlier repository-creation tutorial, kept as practice | Done |
 
@@ -54,8 +60,10 @@ GitHub screen before accepting it.
 
 ## Status
 
-Session 7 checkpoint: FAQ added; an Issue and a pull request document the
-reporting workflow and improve project navigation.
+Final documentation package prepared: quick-start, user guide, FAQ,
+AI editing instructions, and an evidence-based review report are saved.
+A real classmate comment and reply on PR #2 remain to be added before
+final submission.
 
 ## Reference
 
